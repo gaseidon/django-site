@@ -1,0 +1,8 @@
+{%extends 'base.html'%}
+{%block content %}
+{% include 'women/includes/nav.html' only with title2='fsdfdsfdsf'%}
+    {% for i in menu %}
+    <p>{{i}}</p>
+    {% endfor %}
+{% include 'women/includes/nav.html' %}
+ {%endblock%}
